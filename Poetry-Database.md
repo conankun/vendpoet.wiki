@@ -8,6 +8,6 @@ How to get the list of authors
 
 How to get a list of poems for a specific poet
 
-http://poetrydb.org/author/**[Name of Author]**/title
+http://poetrydb.org/author/**Name of Author**/title
 
 e.g) [http://poetrydb.org/author/Emily%20Dickinson/title](http://poetrydb.org/author/Emily%20Dickinson/title)
